@@ -1,0 +1,16 @@
+{
+  "name": "runtime-lab",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "start:node": "turbo run dev --filter=node-app",
+    "start:bun": "turbo run dev --filter=bun-app",
+    "audit:npm": "npm audit --workspaces --audit-level=low",
+    "snyk": "snyk test --all-projects"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0"
+  }
+}
